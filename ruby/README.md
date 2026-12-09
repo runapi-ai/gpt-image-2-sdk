@@ -28,14 +28,14 @@ RunAPI-generated file URLs are temporary. Download and store generated images, v
 
 ## Language notes
 
-Use Ruby keyword arguments and the `RunApi::GptImage2` error classes when building image jobs, Rails workers, or scripts. The available resources are `text_to_image` and `edit_image`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
+Use Ruby keyword arguments and the `RunApi::Core` error classes when building image jobs, Rails workers, or scripts. The available resources are `text_to_image` and `edit_image`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
 
 ## Links
 
 - Model page: https://runapi.ai/models/gpt-image-2
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/gpt-image-2/text-to-image
-- Pricing and rate limits: https://runapi.ai/models/gpt-image-2/text-to-image
+- Pricing and rate limits: https://runapi.ai/models/gpt-image-2
 - Provider comparison: https://runapi.ai/providers/openai
 - Full catalog: https://runapi.ai/models
 - Repository: https://github.com/runapi-ai/gpt-image-2-sdk

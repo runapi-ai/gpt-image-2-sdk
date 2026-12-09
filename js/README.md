@@ -35,7 +35,7 @@ Use the TypeScript types in `src/types.ts` and the resource classes under `src/r
 - Model page: https://runapi.ai/models/gpt-image-2
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/gpt-image-2/text-to-image
-- Pricing and rate limits: https://runapi.ai/models/gpt-image-2/text-to-image
+- Pricing and rate limits: https://runapi.ai/models/gpt-image-2
 - Provider comparison: https://runapi.ai/providers/openai
 - Full catalog: https://runapi.ai/models
 - Repository: https://github.com/runapi-ai/gpt-image-2-sdk
